@@ -1,10 +1,12 @@
 # ppi-interface-dynamics
 
 Code and data for Kwan & Bahar, *Ability to mediate essential dynamics and resilience to
-mechanical stress define the selection of interfacess* (PNAS). The repository contains per-residue data file and scripts to generate the output data.
+mechanical stress define the selection of interfaces* (PNAS). The repository contains per-residue data file and scripts to generate the output data.
+
+Archive: DOI to be added (Zenodo).
 
 The study covers 10 protein assemblies and 18 unbound structures of their constituents
-(`data/systems.csv`, Table S1). Three structures not in the original list includes PP2A heterotrimer 8U1X, the ferredoxin reductase monomer 8PXL and the
+(`data/systems.csv`, Table S1). Three structures not in the original list include PP2A heterotrimer 8U1X, the ferredoxin reductase monomer 8PXL and the
 ferredoxin 2E4Q (role `extra` in `systems.csv`).
 
 ## Quick start
@@ -82,8 +84,21 @@ ProDy 2.6.1 functions `ESSA`, `calcSpectralOverlap` and `calcMechStiff` to 1e-12
 Structure panels (Figs. 1, 3f–g, 4, 6b, S1, S4, S5) were rendered in PyMOL from `results/pdb/`
 and `data/consurf/`.
 
+## Hinge residues
+
+Hinge residues follow the global hinge site definition of Zhang, Gur & Bahar (PNAS 2024,
+121:e2414333121): residues at the crossovers of GNM modes 1–3 (`scripts/hinges.py`). Different
+settings were tested per complex to ensure a proper selection of hinge residues. After computation,
+the location of each hinge along the eigenvectors was inspected, to keep the selection consistent
+with that definition.
+
 ## Evolutionary conservation
 
 Conservation scores come from ConSurf with default settings, run through the ConSurf Colab notebook:
 <https://colab.research.google.com/github/BenTalLab/consurf/blob/master/consurf.ipynb>.
 `data/consurf/` holds the outputs used in Fig. 4 and Fig. S5.
+
+## Citation and license
+
+Cite the paper and the Zenodo archive (see `CITATION.cff`). Code (`scripts/`) is under the MIT
+License (`LICENSE`); data, results and figures are under CC-BY-4.0 (`LICENSE-DATA`).

@@ -1,0 +1,14 @@
+Creative Commons Attribution 4.0 International (CC-BY-4.0)
+
+Copyright (c) 2026 Isabelle Kwan and Ivet Bahar
+
+This license covers data/, results/ and figures/. You may share and adapt this
+material for any purpose, including commercially, if you give appropriate credit
+(cite the paper and this repository), provide a link to the license, and indicate
+if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Third-party data keep their own terms: structures from the Protein Data Bank
+(https://www.rcsb.org, CC0) and Docking Benchmark 5.5, interface data from
+PDBePISA, and conservation scores from ConSurf.

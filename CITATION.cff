@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this archive."
+title: "ppi-interface-dynamics: code and data for Kwan & Bahar"
+type: software
+authors:
+  - family-names: Kwan
+    given-names: Isabelle
+  - family-names: Bahar
+    given-names: Ivet
+license: MIT
+repository-code: "https://github.com/stoneandbone/ppi-interface-dynamics"
+# doi: add the reserved Zenodo DOI here
+preferred-citation:
+  type: article
+  title: "Ability to mediate essential dynamics and resilience to mechanical stress define the selection of interfaces"
+  authors:
+    - family-names: Kwan
+      given-names: Isabelle
+    - family-names: Bahar
+      given-names: Ivet
+  journal: "Proceedings of the National Academy of Sciences of the United States of America"
+  year: 2026
+  # doi: add the article DOI on publication

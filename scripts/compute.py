@@ -48,6 +48,8 @@ def hinge_residues(pdb, gnm, ca):
     vecs = gnm.getEigvecs()[:, :3]
     if pdb == '3O17':   # residues where |eigenvector| <= 0.005
         hs = [np.flatnonzero(np.abs(vecs[:, m]) <= 0.005) for m in range(3)]
+    elif pdb == '1JTG':   # computed with the earlier ProDy build on the cluster (see hinges.py)
+        hs = global_hinges(vecs, legacy=True)
     elif pdb == '2HLE':
         hs = global_hinges(vecs, [c.numAtoms() for c in ca.getHierView().iterChains()], space=5, trim=10)
     else:
