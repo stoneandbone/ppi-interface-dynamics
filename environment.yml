@@ -1,0 +1,14 @@
+name: ppi-interface-dynamics
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy=2.0
+  - scipy=1.15
+  - pandas=2.3
+  - matplotlib=3.10
+  - seaborn=0.13
+  - threadpoolctl
+  - pip
+  - pip:
+      - prody==2.6.1   # getGlobalHinges (hinge residues) needs the ProDy build named in README.md
