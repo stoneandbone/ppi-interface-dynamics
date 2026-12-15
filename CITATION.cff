@@ -9,7 +9,8 @@ authors:
     given-names: Ivet
 license: MIT
 repository-code: "https://github.com/stoneandbone/ppi-interface-dynamics"
-# doi: add the reserved Zenodo DOI here
+doi: 10.5281/zenodo.25252786
+version: v1.0
 preferred-citation:
   type: article
   title: "Ability to mediate essential dynamics and resilience to mechanical stress define the selection of interfaces"

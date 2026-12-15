@@ -3,7 +3,7 @@
 Code and data for Kwan & Bahar, *Ability to mediate essential dynamics and resilience to
 mechanical stress define the selection of interfaces* (PNAS). The repository contains per-residue data file and scripts to generate the output data.
 
-Archive: DOI to be added (Zenodo).
+Archive: [10.5281/zenodo.25252786](https://doi.org/10.5281/zenodo.25252786) (Zenodo, v1.0)
 
 The study covers 10 protein assemblies and 18 unbound structures of their constituents
 (`data/systems.csv`, Table S1). Three structures not in the original list include PP2A heterotrimer 8U1X, the ferredoxin reductase monomer 8PXL and the
