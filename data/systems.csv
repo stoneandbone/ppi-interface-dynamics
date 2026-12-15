@@ -1,30 +1,33 @@
-complex,role,pdb,label,color
-1M10,complex,1M10,vWF-GpIbα,blue
-1M10,prot,1AUQ,vWF,blue
-1M10,lig,1M0Z,GpIbα,blue
-1WDW,complex,1WDW,TrpS α₂β₂,orange
-1WDW,prot,1V8Z,TrpS β Dimer,orange
-1WDW,lig,1GEQ,TrpS α Subunit,orange
-3O17,complex,3O17,JNK1 Dimer,purple
-3O17,prot,4QTD,JNK1 Monomer,purple
-3O17,prot,4QTD,JNK1 Monomer,purple
-2YVJ,complex,2YVJ,BphA3-BphA4,red
-2YVJ,lig,2E4P,BphA3,red
-2YVJ,prot,2YVF,BphA4,red
-2IE3,complex,2IE3,PP2A Subunits A and C,green
-2IE3,prot,1B3U,PP2A Subunit A,green
-1JTG,complex,1JTG,TEM-1-BLIP-II,skyblue
-1JTG,prot,1ZG4,BLIP-II,skyblue
-1JTG,lig,3GMU,TEM-1,skyblue
-2HLE,complex,2HLE,EphB4-ephrinB2,peru
-2HLE,prot,2BBA,EphB4,peru
-2HLE,lig,1IKO,ephrinB2,peru
-4ZQK,complex,4ZQK,PD1-PDL1,teal
-4ZQK,prot,3RRQ,PD1,teal
-4ZQK,lig,5J8O,PDL1,teal
-2PCC,complex,2PCC,Cyt $c$-Cyt $c$ peroxidase,plum
-2PCC,prot,1CCP,Cyt $c$ peroxidase,plum
-2PCC,lig,1YCC,Cyt $c$,plum
-2AJF,complex,2AJF,Spike RBD-ACE2,turquoise
-2AJF,prot,1R42,ACE2,turquoise
-2AJF,lig,2GHV,Spike RBD,turquoise
+complex,role,pdb,label,color,state
+1M10,complex,1M10,vWF-GpIbα,blue,complex
+1M10,prot,1AUQ,vWF,blue,unbound
+1M10,lig,1M0Z,GpIbα,blue,unbound
+1WDW,complex,1WDW,TrpS α₂β₂,orange,complex
+1WDW,prot,1V8Z,TrpS β Dimer,orange,unbound
+1WDW,lig,1GEQ,TrpS α Subunit,orange,unbound
+3O17,complex,3O17,JNK1 Dimer,purple,complex
+3O17,prot,4QTD,JNK1 Monomer,purple,unbound
+3O17,prot,4QTD,JNK1 Monomer,purple,unbound
+2YVJ,complex,2YVJ,BphA3-BphA4,red,complex
+2YVJ,lig,2E4P,BphA3,red,unbound
+2YVJ,prot,2YVF,BphA4,red,unbound
+2IE3,complex,2IE3,PP2A Subunits A and C,green,complex
+2IE3,prot,1B3U,PP2A Subunit A,green,unbound
+1JTG,complex,1JTG,TEM-1-BLIP-II,skyblue,complex
+1JTG,prot,1ZG4,BLIP-II,skyblue,unbound
+1JTG,lig,3GMU,TEM-1,skyblue,unbound
+2HLE,complex,2HLE,EphB4-ephrinB2,peru,complex
+2HLE,prot,2BBA,EphB4,peru,unbound
+2HLE,lig,1IKO,ephrinB2,peru,unbound
+4ZQK,complex,4ZQK,PD1-PDL1,teal,complex
+4ZQK,prot,3RRQ,PD1,teal,unbound
+4ZQK,lig,5J8O,PDL1,teal,unbound
+2PCC,complex,2PCC,Cyt $c$-Cyt $c$ peroxidase,plum,complex
+2PCC,prot,1CCP,Cyt $c$ peroxidase,plum,unbound
+2PCC,lig,1YCC,Cyt $c$,plum,unbound
+2AJF,complex,2AJF,Spike RBD-ACE2,turquoise,complex
+2AJF,prot,1R42,ACE2,turquoise,unbound
+2AJF,lig,2GHV,Spike RBD,turquoise,unbound
+8U1X,extra,8U1X,PP2A A-B-C heterotrimer,grey,complex
+8PXL,extra,8PXL,Ferredoxin reductase monomer,grey,unbound
+2E4Q,extra,2E4Q,BphA3 ferredoxin,grey,unbound

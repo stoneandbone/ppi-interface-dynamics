@@ -15,11 +15,12 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from prody import GNM, calcSqFlucts, confProDy, extendAtomicData, getGlobalHinges, parsePDB, writePDB
+from prody import GNM, calcSqFlucts, confProDy, extendAtomicData, parsePDB, writePDB
 from scipy.stats import zscore
 from threadpoolctl import threadpool_limits
 
 import scan
+from hinges import global_hinges
 
 confProDy(verbosity='none')
 ROOT = Path(__file__).resolve().parents[1]
@@ -44,10 +45,13 @@ def interface_indices(ca, rows, unbound):
 
 def hinge_residues(pdb, gnm, ca):
     """Global hinges of GNM modes 1-3 (Zhang, Gur & Bahar, PNAS 2024), with the per-complex settings used."""
+    vecs = gnm.getEigvecs()[:, :3]
     if pdb == '3O17':   # residues where |eigenvector| <= 0.005
-        hs = [np.flatnonzero(np.abs(gnm.getEigvecs()[:, m]) <= 0.005) for m in range(3)]
+        hs = [np.flatnonzero(np.abs(vecs[:, m]) <= 0.005) for m in range(3)]
+    elif pdb == '2HLE':
+        hs = global_hinges(vecs, [c.numAtoms() for c in ca.getHierView().iterChains()], space=5, trim=10)
     else:
-        hs = getGlobalHinges(gnm, n_modes=3, **(dict(trim=10, space=5, atoms=ca) if pdb == '2HLE' else {}))
+        hs = global_hinges(vecs)
     return np.array(sorted({h for m in hs for h in m}), dtype=int)
 
 
@@ -110,9 +114,9 @@ def main():
         if a.pdb and s.pdb not in a.pdb:
             continue
         rows = interfaces[interfaces.complex == s.complex]
-        if s.role != 'complex':
-            rows = rows[rows.type == s.role]
-        run(s.pdb, 'complex' if s.role == 'complex' else 'unbound', rows, a.workers)
+        if s.state == 'unbound':
+            rows = rows[rows.type == s.role]   # 'extra' unbound structures have no interface rows
+        run(s.pdb, s.state, rows, a.workers)
 
 
 if __name__ == '__main__':

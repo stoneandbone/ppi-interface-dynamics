@@ -24,7 +24,7 @@ def norm(x):
 
 def load():
     s = pd.read_csv(ROOT / 'data' / 'systems.csv')
-    s['state'] = np.where(s.role == 'complex', 'complex', 'unbound')
+    s = s[s.role != 'extra']                   # 8U1X, 8PXL, 2E4Q appear only in structure panels (Fig. 4f, S5)
     data = {}
     for pdb, state in set(zip(s.pdb, s.state)):
         f = lambda q: np.load(ROOT / 'results' / f'{pdb}_{state}_{q}.npy')

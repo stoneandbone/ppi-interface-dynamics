@@ -11,4 +11,4 @@ dependencies:
   - threadpoolctl
   - pip
   - pip:
-      - prody==2.6.1   # getGlobalHinges (hinge residues) needs the ProDy build named in README.md
+      - prody==2.6.1

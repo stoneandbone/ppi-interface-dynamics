@@ -5,7 +5,9 @@ global dynamics* (PNAS). The repository regenerates every per-residue data file 
 figure panel of the paper.
 
 The study covers 10 protein assemblies and 18 unbound structures of their constituents
-(`data/systems.csv`, Table S1).
+(`data/systems.csv`, Table S1). Three more structures appear only in the structure panels of
+Fig. 4f and Fig. S5: the PP2A heterotrimer 8U1X, the ferredoxin reductase monomer 8PXL and the
+ferredoxin 2E4Q (role `extra` in `systems.csv`).
 
 ## Quick start
 
@@ -39,7 +41,9 @@ data/consurf/ ──────────────────────
 | `data/systems.csv` | Each structure: its complex, role, label and plot colour, in figure order |
 | `data/consurf/` | ConSurf grades and conservation-scored structures, per chain |
 | `scripts/scan.py` | Per-residue ANM perturbation scan |
+| `scripts/hinges.py` | Global hinge detection (Zhang, Gur & Bahar, PNAS 2024), as in the ProDy build used for the paper |
 | `scripts/compute.py` | Computes `results/` |
+| `scripts/interfaces.py` | Rebuilds the interfacial residues of `interfaces.csv` from `data/pisa/` |
 | `scripts/figures.py` | Draws `figures/` |
 | `results/` | `<PDB>_<complex|unbound>_<quantity>.npy`, one value per residue (CA order) |
 | `results/pdb/` | Structures with essentiality or square fluctuations in the B-factor column |
