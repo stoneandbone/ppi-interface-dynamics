@@ -1,12 +1,10 @@
 # ppi-interface-dynamics
 
-Code and data for Kwan & Bahar, *Interfacial residues are distinguished by their essential role in
-global dynamics* (PNAS). The repository regenerates every per-residue data file and every plotted
-figure panel of the paper.
+Code and data for Kwan & Bahar, *Ability to mediate essential dynamics and resilience to
+mechanical stress define the selection of interfacess* (PNAS). The repository contains per-residue data file and scripts to generate the output data.
 
 The study covers 10 protein assemblies and 18 unbound structures of their constituents
-(`data/systems.csv`, Table S1). Three more structures appear only in the structure panels of
-Fig. 4f and Fig. S5: the PP2A heterotrimer 8U1X, the ferredoxin reductase monomer 8PXL and the
+(`data/systems.csv`, Table S1). Three structures not in the original list includes PP2A heterotrimer 8U1X, the ferredoxin reductase monomer 8PXL and the
 ferredoxin 2E4Q (role `extra` in `systems.csv`).
 
 ## Quick start
@@ -14,8 +12,8 @@ ferredoxin 2E4Q (role `extra` in `systems.csv`).
 ```bash
 conda env create -f environment.yml
 conda activate ppi-interface-dynamics
-python scripts/compute.py      # results/  (about 10 min on 10 cores)
-python scripts/figures.py      # figures/
+python scripts/compute.py     
+python scripts/figures.py      # for figure generation.
 ```
 
 `compute.py` takes PDB IDs to run selected structures (`python scripts/compute.py 1M10 1AUQ`) and
