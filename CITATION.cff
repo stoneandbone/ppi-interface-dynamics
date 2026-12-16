@@ -9,6 +9,7 @@ authors:
     given-names: Ivet
 license: MIT
 repository-code: "https://github.com/stoneandbone/ppi-interface-dynamics"
+doi: 10.5281/zenodo.25294974
 version: v1.0
 preferred-citation:
   type: article
